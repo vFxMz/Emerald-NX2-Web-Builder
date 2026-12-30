@@ -1,0 +1,912 @@
+{
+  "assets": {
+    "ciaForwarder": null,
+    "recipe": {
+      "path": "payload/emerald3ds.recipe",
+      "sha256": "db598bf44f672d88913c2e07289fac7985ee3ccbca78b4349c0582b4b1da8353",
+      "size": 1980400
+    },
+    "smdh": {
+      "path": "payload/emerald-nx2.nro",
+      "releaseAsset": "emerald-nx2.nro",
+      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "size": 390342
+    },
+    "threeDsx": {
+      "path": "payload/emerald-game.nro",
+      "releaseAsset": "emerald-game.nro",
+      "sha256": "179b7ef17caa128a591aea98d32a158d5f528d75d8c1aee56369f0f3f36fe79b",
+      "size": 25482438
+    }
+  },
+  "builderVersion": "0.6.0",
+  "dataAbi": "5367b5c6",
+  "entrypoint": {
+    "apiVersion": 2,
+    "function": "run_web_build",
+    "module": "emerald3ds_builder.web",
+    "pythonPath": "python"
+  },
+  "files": [
+    {
+      "path": "licenses/AI_DISCLOSURE.md",
+      "sha256": "bfdfa74c876b4a724c2238037a1e6f166f0121d5ed387c10ed0e66900471baca",
+      "size": 646
+    },
+    {
+      "path": "licenses/LICENSE-PORT.md",
+      "sha256": "7d819da889b26235c34129c838de2f5bc2920b553c29b810d7253c72cb18ee0a",
+      "size": 23291
+    },
+    {
+      "path": "licenses/NOTICE.md",
+      "sha256": "8463a8ff1359498bfad322ae06d7c721c83405244d0fc4e82ffced2a094d58bd",
+      "size": 3158
+    },
+    {
+      "path": "licenses/voxel-NOTICE.md",
+      "sha256": "26df973f169b89483aec908ab1b45b57fa4392f8c25e987b0f1691eadf792fab",
+      "size": 1719
+    },
+    {
+      "path": "payload/data/assets/asset_index.bin",
+      "sha256": "a9609cfb8dc0e259ece402d9c1447d52ae95d1fe15e999eeda955a735879da06",
+      "size": 77508
+    },
+    {
+      "path": "payload/data/assets/asset_map.txt",
+      "sha256": "ac97a731c5b3967dd503756ecaa86b99e4bd1e0bbcbaf7594f2f00e57e924aea",
+      "size": 402267
+    },
+    {
+      "path": "payload/data/assets/asset_ptr_index.bin",
+      "sha256": "318371bde24548db8460370f60d5a5238f603bfd3c43dba83beaabf5b2d4ca5b",
+      "size": 16068
+    },
+    {
+      "path": "payload/data/assets/asset_ptr_map.txt",
+      "sha256": "6a56f8d26aeebf6a18f32efdf1b2901db5dca432494c8400ee4ec32645371065",
+      "size": 37511
+    },
+    {
+      "path": "payload/data/battle/hud.bin",
+      "sha256": "ea1106080cde91891ed3838b80b6f1ab802e639c1eb7641e9721784141e7d317",
+      "size": 202868
+    },
+    {
+      "path": "payload/data/boot.txt",
+      "sha256": "d1c846b2e4ec8a696642e5cb23fb90553a723e701618c07693adc757931fdefb",
+      "size": 21
+    },
+    {
+      "path": "payload/data/bottom/battle.bin",
+      "sha256": "dc1fcd10186145088b648c5e4b4bda60a8ee9e501bf6f5ff73ef77f381ed7fd1",
+      "size": 1402380
+    },
+    {
+      "path": "payload/data/bottom/menu.bin",
+      "sha256": "36dc354bdb929dff054bc096f23a12d614fb0fec208212dff7b202d5a78a8d6f",
+      "size": 181790
+    },
+    {
+      "path": "payload/data/bottom/menu_top.bin",
+      "sha256": "ec6cdaf95d26af932c6c657421552d5315b857548c8183e47d13f8c1a1163607",
+      "size": 192020
+    },
+    {
+      "path": "payload/data/engine/abi.bin",
+      "sha256": "59362a454989e56b07ebc79573a7104b0835abdab70bb9aae01795d75f3f168f",
+      "size": 4
+    },
+    {
+      "path": "payload/data/engine/build_id.bin",
+      "sha256": "a870aeaab87478214d2d12bd48d130a781643d324335d6d9c91721f21173b2cf",
+      "size": 32
+    },
+    {
+      "path": "payload/data/gamedata/gamedata.rel",
+      "sha256": "a73d9b2fba6ebd757c1ad3ae89f5d3ab6e47962d5e2199b3d0fa6d0d4fae2808",
+      "size": 181916
+    },
+    {
+      "path": "payload/data/scripts/scripts.rel",
+      "sha256": "6f93027578c6057131e7aa875364b6c789c56a70d8f85770c2f64e57b95c30db",
+      "size": 100440
+    },
+    {
+      "path": "payload/data/shaders/voxel.shbin",
+      "sha256": "94dab87b9bc962cabf1971f9252c891ac9b30763bf5b748d52d6f4c047f169d8",
+      "size": 25
+    },
+    {
+      "path": "payload/data/sound/songs.rel",
+      "sha256": "ba5fbca8ad8d0087688e56827d6f9b37686a45abef0ac948874bb74c7cc030e4",
+      "size": 43992
+    },
+    {
+      "path": "payload/data/voxel/trees.rgba5551",
+      "sha256": "335fe1d3792644fde811be739211a0fe9d3e8f8d10981d7ff23e92994f9b43c1",
+      "size": 65536
+    },
+    {
+      "path": "payload/de/data/assets/asset_index.bin",
+      "sha256": "265fb2f44179008f33987e0ac4b65580a728951ad65aca60100a65d7bde5c44d",
+      "size": 77124
+    },
+    {
+      "path": "payload/de/data/assets/asset_map.txt",
+      "sha256": "5a0406f753c638067e9b9afbd0f1314579546dc1e0f1d5100028abedeeb27d31",
+      "size": 399888
+    },
+    {
+      "path": "payload/de/data/assets/asset_ptr_index.bin",
+      "sha256": "97f3411cd0bfeedd77a37244db297305ae41a3e15df352e4ab445731133075ed",
+      "size": 16068
+    },
+    {
+      "path": "payload/de/data/assets/asset_ptr_map.txt",
+      "sha256": "a311d327f5e51e7e280f793e41709017b42cbbebb77664a34c184b89edabe981",
+      "size": 37511
+    },
+    {
+      "path": "payload/de/data/battle/hud.bin",
+      "sha256": "ea1106080cde91891ed3838b80b6f1ab802e639c1eb7641e9721784141e7d317",
+      "size": 202868
+    },
+    {
+      "path": "payload/de/data/boot.txt",
+      "sha256": "d1c846b2e4ec8a696642e5cb23fb90553a723e701618c07693adc757931fdefb",
+      "size": 21
+    },
+    {
+      "path": "payload/de/data/bottom/battle.bin",
+      "sha256": "dc1fcd10186145088b648c5e4b4bda60a8ee9e501bf6f5ff73ef77f381ed7fd1",
+      "size": 1402380
+    },
+    {
+      "path": "payload/de/data/bottom/menu.bin",
+      "sha256": "36dc354bdb929dff054bc096f23a12d614fb0fec208212dff7b202d5a78a8d6f",
+      "size": 181790
+    },
+    {
+      "path": "payload/de/data/bottom/menu_top.bin",
+      "sha256": "ec6cdaf95d26af932c6c657421552d5315b857548c8183e47d13f8c1a1163607",
+      "size": 192020
+    },
+    {
+      "path": "payload/de/data/engine/abi.bin",
+      "sha256": "426abad7e672c56050b1f3c11899310ba0955cfad1bed5fbb3b0e48f9f52623b",
+      "size": 4
+    },
+    {
+      "path": "payload/de/data/engine/build_id.bin",
+      "sha256": "9e9b54f0c94af9cd9f0f3e4402dbbf0f1c6d26ebc22b052456aa9b934786df56",
+      "size": 32
+    },
+    {
+      "path": "payload/de/data/gamedata/gamedata.rel",
+      "sha256": "b7c02b935d1d486fb3bbf8a1cd3fb9b7421bc6a76b7357add09ae090e5e09030",
+      "size": 181740
+    },
+    {
+      "path": "payload/de/data/scripts/scripts.rel",
+      "sha256": "df4f2be98ce1dc8ca893b53ebde8198f41d32d374ad8d2a473d25ebe7725aab5",
+      "size": 100440
+    },
+    {
+      "path": "payload/de/data/shaders/voxel.shbin",
+      "sha256": "94dab87b9bc962cabf1971f9252c891ac9b30763bf5b748d52d6f4c047f169d8",
+      "size": 25
+    },
+    {
+      "path": "payload/de/data/sound/songs.rel",
+      "sha256": "7f531f83f212ef7dae05e190cb16fa17a26159e38d8d2052e775a936eabcde61",
+      "size": 43992
+    },
+    {
+      "path": "payload/de/data/voxel/trees.rgba5551",
+      "sha256": "335fe1d3792644fde811be739211a0fe9d3e8f8d10981d7ff23e92994f9b43c1",
+      "size": 65536
+    },
+    {
+      "path": "payload/de/emerald-game.nro",
+      "sha256": "5c2e430249539b6d36994638d931a815e769b012cda4c2e2a257d240ab00014a",
+      "size": 25490630
+    },
+    {
+      "path": "payload/de/emerald-nx2.nro",
+      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "size": 390342
+    },
+    {
+      "path": "payload/de/emerald3ds.recipe",
+      "sha256": "897d14a6d140f27b5b076558452515aa3a86de8b4b2719fe01f2977923326724",
+      "size": 1987872
+    },
+    {
+      "path": "payload/defaults/resolution.txt",
+      "sha256": "b0157754545d124e3c620f7c4e7defb0bc213836aa0dd9e745f57d7b3246a276",
+      "size": 10
+    },
+    {
+      "path": "payload/defaults/settings.txt",
+      "sha256": "0d38534a262cd902d950068f68b048de98b2de3a4d560fc6cdffc4eea6187e6a",
+      "size": 456
+    },
+    {
+      "path": "payload/emerald-game.nro",
+      "sha256": "179b7ef17caa128a591aea98d32a158d5f528d75d8c1aee56369f0f3f36fe79b",
+      "size": 25482438
+    },
+    {
+      "path": "payload/emerald-nx2.nro",
+      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "size": 390342
+    },
+    {
+      "path": "payload/emerald3ds.recipe",
+      "sha256": "db598bf44f672d88913c2e07289fac7985ee3ccbca78b4349c0582b4b1da8353",
+      "size": 1980400
+    },
+    {
+      "path": "payload/es/data/assets/asset_index.bin",
+      "sha256": "8a53dfc90e1c071dfa1111fa91c23cf5b7ef5e6da8a7cb1aa84986f9443e1d9e",
+      "size": 77136
+    },
+    {
+      "path": "payload/es/data/assets/asset_map.txt",
+      "sha256": "df3d3c055a7e7357a3d1f90759f9fc5b63b1dbbfbdb3373f988cb89f861c4c2c",
+      "size": 399949
+    },
+    {
+      "path": "payload/es/data/assets/asset_ptr_index.bin",
+      "sha256": "e5081f794aad645d742a36d9cc758b4b61326cddac3de1f999da22fe7ac0e11f",
+      "size": 16068
+    },
+    {
+      "path": "payload/es/data/assets/asset_ptr_map.txt",
+      "sha256": "43e0a4388d2708a9f3fbe29e9b3a1611776b3ea66895c835ae4d99345a5f840f",
+      "size": 37511
+    },
+    {
+      "path": "payload/es/data/battle/hud.bin",
+      "sha256": "ea1106080cde91891ed3838b80b6f1ab802e639c1eb7641e9721784141e7d317",
+      "size": 202868
+    },
+    {
+      "path": "payload/es/data/boot.txt",
+      "sha256": "d1c846b2e4ec8a696642e5cb23fb90553a723e701618c07693adc757931fdefb",
+      "size": 21
+    },
+    {
+      "path": "payload/es/data/bottom/battle.bin",
+      "sha256": "dc1fcd10186145088b648c5e4b4bda60a8ee9e501bf6f5ff73ef77f381ed7fd1",
+      "size": 1402380
+    },
+    {
+      "path": "payload/es/data/bottom/menu.bin",
+      "sha256": "36dc354bdb929dff054bc096f23a12d614fb0fec208212dff7b202d5a78a8d6f",
+      "size": 181790
+    },
+    {
+      "path": "payload/es/data/bottom/menu_top.bin",
+      "sha256": "ec6cdaf95d26af932c6c657421552d5315b857548c8183e47d13f8c1a1163607",
+      "size": 192020
+    },
+    {
+      "path": "payload/es/data/engine/abi.bin",
+      "sha256": "91bc459f64a3e42c97bb527801b7084936e1e0ed5fb12cc5666df4c1c378c01f",
+      "size": 4
+    },
+    {
+      "path": "payload/es/data/engine/build_id.bin",
+      "sha256": "fff47f76f73bc785c3f2c1b1d5e7bc007dcc92c85e13a390dc7dae674815afb9",
+      "size": 32
+    },
+    {
+      "path": "payload/es/data/gamedata/gamedata.rel",
+      "sha256": "59a05698117ebc629f89e6a11b1c4e9458626c34524e296c4a428c37f5c68e0a",
+      "size": 181720
+    },
+    {
+      "path": "payload/es/data/scripts/scripts.rel",
+      "sha256": "b6d5f7a444fd71f94125f910942a417779d336a052339a9ad650929883bdbf8b",
+      "size": 100440
+    },
+    {
+      "path": "payload/es/data/shaders/voxel.shbin",
+      "sha256": "94dab87b9bc962cabf1971f9252c891ac9b30763bf5b748d52d6f4c047f169d8",
+      "size": 25
+    },
+    {
+      "path": "payload/es/data/sound/songs.rel",
+      "sha256": "fabae127dcd4c253dd9996b3c12d51234d2ccd8e0996ddf316fb8f32f1167172",
+      "size": 43992
+    },
+    {
+      "path": "payload/es/data/voxel/trees.rgba5551",
+      "sha256": "335fe1d3792644fde811be739211a0fe9d3e8f8d10981d7ff23e92994f9b43c1",
+      "size": 65536
+    },
+    {
+      "path": "payload/es/emerald-game.nro",
+      "sha256": "84880ceab12836da63fbf4ea6f9b09baae1e338273efb280864c0c218683799e",
+      "size": 25486534
+    },
+    {
+      "path": "payload/es/emerald-nx2.nro",
+      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "size": 390342
+    },
+    {
+      "path": "payload/es/emerald3ds.recipe",
+      "sha256": "7c63d248f1f6804d4f312f6544a78067b58033694d10567fc61a59ac68d3b1d6",
+      "size": 1993604
+    },
+    {
+      "path": "payload/fr/data/assets/asset_index.bin",
+      "sha256": "19282e70fc015462aeb0d7ec7707b185bd18bcb33616e99ceadfd7c0c3b1dbfb",
+      "size": 77136
+    },
+    {
+      "path": "payload/fr/data/assets/asset_map.txt",
+      "sha256": "79f2c493f4d607c74e16c05c09562f040005599b82616368d5fd0a477a1493e2",
+      "size": 399948
+    },
+    {
+      "path": "payload/fr/data/assets/asset_ptr_index.bin",
+      "sha256": "874de4b574def0c166212dc3b260ab10223169e7b1f0942af7fd99b3917039cd",
+      "size": 16068
+    },
+    {
+      "path": "payload/fr/data/assets/asset_ptr_map.txt",
+      "sha256": "d36e458b9e03379d99babf320dd88d54d19edf3bacc046df4123f01e9bfeea84",
+      "size": 37511
+    },
+    {
+      "path": "payload/fr/data/battle/hud.bin",
+      "sha256": "ea1106080cde91891ed3838b80b6f1ab802e639c1eb7641e9721784141e7d317",
+      "size": 202868
+    },
+    {
+      "path": "payload/fr/data/boot.txt",
+      "sha256": "d1c846b2e4ec8a696642e5cb23fb90553a723e701618c07693adc757931fdefb",
+      "size": 21
+    },
+    {
+      "path": "payload/fr/data/bottom/battle.bin",
+      "sha256": "dc1fcd10186145088b648c5e4b4bda60a8ee9e501bf6f5ff73ef77f381ed7fd1",
+      "size": 1402380
+    },
+    {
+      "path": "payload/fr/data/bottom/menu.bin",
+      "sha256": "36dc354bdb929dff054bc096f23a12d614fb0fec208212dff7b202d5a78a8d6f",
+      "size": 181790
+    },
+    {
+      "path": "payload/fr/data/bottom/menu_top.bin",
+      "sha256": "ec6cdaf95d26af932c6c657421552d5315b857548c8183e47d13f8c1a1163607",
+      "size": 192020
+    },
+    {
+      "path": "payload/fr/data/engine/abi.bin",
+      "sha256": "cd7da46acf1472c786b46224046f80f1cb75450ad0b8e984222caead9eb0d207",
+      "size": 4
+    },
+    {
+      "path": "payload/fr/data/engine/build_id.bin",
+      "sha256": "391c15e6208a4b32cff2c1bb5e777a8a2846a25dde64269b76e0199040f86f88",
+      "size": 32
+    },
+    {
+      "path": "payload/fr/data/gamedata/gamedata.rel",
+      "sha256": "dfb3c623735fc657b863c222309be22c2c9480678daff18d202580e003aec191",
+      "size": 181720
+    },
+    {
+      "path": "payload/fr/data/scripts/scripts.rel",
+      "sha256": "8df5c809268b938b89471eabbec571887252b8ba8142642bab5b95a57fdffbf9",
+      "size": 100440
+    },
+    {
+      "path": "payload/fr/data/shaders/voxel.shbin",
+      "sha256": "94dab87b9bc962cabf1971f9252c891ac9b30763bf5b748d52d6f4c047f169d8",
+      "size": 25
+    },
+    {
+      "path": "payload/fr/data/sound/songs.rel",
+      "sha256": "d1a6c158fec91577e1b7620e79d1ac5d62443501a3159c19b170528160f8aada",
+      "size": 43992
+    },
+    {
+      "path": "payload/fr/data/voxel/trees.rgba5551",
+      "sha256": "335fe1d3792644fde811be739211a0fe9d3e8f8d10981d7ff23e92994f9b43c1",
+      "size": 65536
+    },
+    {
+      "path": "payload/fr/emerald-game.nro",
+      "sha256": "c5fa3d85abfdf9087e04eb04e5b843cbdb876b41546901be860db1ca1fe3009c",
+      "size": 25486534
+    },
+    {
+      "path": "payload/fr/emerald-nx2.nro",
+      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "size": 390342
+    },
+    {
+      "path": "payload/fr/emerald3ds.recipe",
+      "sha256": "2db80f5b7c5f8cf61553855665e6ead4b1e05901e353b1d11dc244da668503fc",
+      "size": 1988528
+    },
+    {
+      "path": "payload/it/data/assets/asset_index.bin",
+      "sha256": "7aea75dbd7ef773ce0ede173c57be8d486c96770a908774659e7d26539699b55",
+      "size": 77136
+    },
+    {
+      "path": "payload/it/data/assets/asset_map.txt",
+      "sha256": "0a6770ab10092c5b8dca5bfe1b0d6e47b34269d9e377d6cb45cc9a2f7e8a5e30",
+      "size": 399949
+    },
+    {
+      "path": "payload/it/data/assets/asset_ptr_index.bin",
+      "sha256": "029564a09574472457eb9945955631a68789d13756d5bc95152b1fe556690319",
+      "size": 16068
+    },
+    {
+      "path": "payload/it/data/assets/asset_ptr_map.txt",
+      "sha256": "26e63e0320971cd061980e6e01ee9b0264d89350e983a6882e563260ad3abca7",
+      "size": 37511
+    },
+    {
+      "path": "payload/it/data/battle/hud.bin",
+      "sha256": "ea1106080cde91891ed3838b80b6f1ab802e639c1eb7641e9721784141e7d317",
+      "size": 202868
+    },
+    {
+      "path": "payload/it/data/boot.txt",
+      "sha256": "d1c846b2e4ec8a696642e5cb23fb90553a723e701618c07693adc757931fdefb",
+      "size": 21
+    },
+    {
+      "path": "payload/it/data/bottom/battle.bin",
+      "sha256": "dc1fcd10186145088b648c5e4b4bda60a8ee9e501bf6f5ff73ef77f381ed7fd1",
+      "size": 1402380
+    },
+    {
+      "path": "payload/it/data/bottom/menu.bin",
+      "sha256": "36dc354bdb929dff054bc096f23a12d614fb0fec208212dff7b202d5a78a8d6f",
+      "size": 181790
+    },
+    {
+      "path": "payload/it/data/bottom/menu_top.bin",
+      "sha256": "ec6cdaf95d26af932c6c657421552d5315b857548c8183e47d13f8c1a1163607",
+      "size": 192020
+    },
+    {
+      "path": "payload/it/data/engine/abi.bin",
+      "sha256": "2adcb437df8c649718d1940063ae36221b9a86bb0852968d2603a357ee392a6f",
+      "size": 4
+    },
+    {
+      "path": "payload/it/data/engine/build_id.bin",
+      "sha256": "1a2ff2b493a8b2ccc5ad5316d8cdfa088d2a22e339f12ca0ec74ddc145fdbc09",
+      "size": 32
+    },
+    {
+      "path": "payload/it/data/gamedata/gamedata.rel",
+      "sha256": "a2786bd9436ea6033c879b4414d29f3b1fea634374117c89b9d5e860162437cc",
+      "size": 181720
+    },
+    {
+      "path": "payload/it/data/scripts/scripts.rel",
+      "sha256": "07ff56d52a7324342892f47a50d3388c888f23112fa03405099cac7f621729fd",
+      "size": 100440
+    },
+    {
+      "path": "payload/it/data/shaders/voxel.shbin",
+      "sha256": "94dab87b9bc962cabf1971f9252c891ac9b30763bf5b748d52d6f4c047f169d8",
+      "size": 25
+    },
+    {
+      "path": "payload/it/data/sound/songs.rel",
+      "sha256": "d1a6c158fec91577e1b7620e79d1ac5d62443501a3159c19b170528160f8aada",
+      "size": 43992
+    },
+    {
+      "path": "payload/it/data/voxel/trees.rgba5551",
+      "sha256": "335fe1d3792644fde811be739211a0fe9d3e8f8d10981d7ff23e92994f9b43c1",
+      "size": 65536
+    },
+    {
+      "path": "payload/it/emerald-game.nro",
+      "sha256": "57473d7bf551e5744572073db969eed334e7cf711d750565c2e59afc7551031f",
+      "size": 25486534
+    },
+    {
+      "path": "payload/it/emerald-nx2.nro",
+      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "size": 390342
+    },
+    {
+      "path": "payload/it/emerald3ds.recipe",
+      "sha256": "d014c24b6b17221eeac4a7bbf43ada58d3f92253981ee744702453e8ceb65e38",
+      "size": 1980072
+    },
+    {
+      "path": "payload/voxelgen/assets/voxel/relief_fixes.json",
+      "sha256": "4dc3142599378284debf958994aa0d60a7769e5b963335636ca329b03d44b1f8",
+      "size": 4020929
+    },
+    {
+      "path": "payload/voxelgen/scripts/dump_region_art.py",
+      "sha256": "4f4e6e5bc9afdabf1871f7ca0a3a381629ec6cf7524895faabff90a57d888bce",
+      "size": 5499
+    },
+    {
+      "path": "payload/voxelgen/scripts/gen_intro_margins.py",
+      "sha256": "d4b3c96e87a816845a660f8effc1f51cd35e300ccfe616e1c69200d01c57f9b7",
+      "size": 26461
+    },
+    {
+      "path": "payload/voxelgen/scripts/gen_voxel_buildings.py",
+      "sha256": "07c18faa2bb959ad9c8df21d3aaa1f17a6456bd82305ef4964b367d8f66b5119",
+      "size": 258549
+    },
+    {
+      "path": "payload/voxelgen/scripts/gen_voxel_regions.py",
+      "sha256": "f3b6d8004d4618112cf77f71ab7a564779bef5e36e286f5ac423cfffbd62c530",
+      "size": 3276
+    },
+    {
+      "path": "payload/voxelgen/scripts/gen_voxel_relief.py",
+      "sha256": "9dac2bd04a239a1395fab6663f50d2f77a5383eb4289c98fe9055662e7c2d463",
+      "size": 236445
+    },
+    {
+      "path": "payload/voxelgen/scripts/gen_voxel_sign_masks.py",
+      "sha256": "b83e17ba6fef7482653da31759a5b38a7515c9bfae6d7bfe1ad59f32f848321a",
+      "size": 7551
+    },
+    {
+      "path": "payload/voxelgen/scripts/reliefbin.py",
+      "sha256": "0045e4a825f9b77ce6e551f18e103548edd2b1b021f97b43b1f9a6a4657bae4c",
+      "size": 4406
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_art.py",
+      "sha256": "8c4553d2bca07814ff82c5e62aa66542901d62b958935f6b2440d7d0ea3c94ca",
+      "size": 6401
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_bridge.py",
+      "sha256": "8ffb0f73d406c8c34870fe6577770dd85dea24ef909408bb67d3bbc5289864b6",
+      "size": 121921
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_building.py",
+      "sha256": "0d251a8fc51777f5c2dc1900705809cc469f028852ec17fc88637791969168d7",
+      "size": 183210
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_building_specs.py",
+      "sha256": "318e7e329703316dbddf6e4c45edd620a942a3640badd8525a163acec7d4b533",
+      "size": 498416
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_cable.py",
+      "sha256": "94f93e0a031a81f502e4c8887aa991b59db155e28bdefc442f72b527f09d31ae",
+      "size": 16883
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_cache.py",
+      "sha256": "84aa962ea28bfe543fc0a3e36172d3c6e2a88568e0e7c0d3455b3a992844f80c",
+      "size": 2901
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_cells.py",
+      "sha256": "cb065d8e055744b9a828c71d6a1a54e96098838c3dc5db5e03fac0af868520a2",
+      "size": 24825
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_defect_scan.py",
+      "sha256": "a854121ae7f49e145735c24f2a71e7dba004c3d9a83bce442c226c92ffdd8b84",
+      "size": 28614
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_engine_view.py",
+      "sha256": "20b2920a2a28d79d598b52918e4e403debf2d5bf479f583b574a757112f6d776",
+      "size": 37704
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_fence.py",
+      "sha256": "4d3ee7161e4a7496b91a34041e9db7fb31cbd0d065c9fd59163d10abc8b752f8",
+      "size": 18422
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_floor.py",
+      "sha256": "08cd77988f8d0dc4b5217ce92e4af1f9700eabcfb2f133aa969d40ec0bd2968a",
+      "size": 814
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_fortree.py",
+      "sha256": "7b1f2841931ba5e42dc2f555b67ad168ef4755920952385b4125602901ae0616",
+      "size": 17327
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_image.py",
+      "sha256": "fec30e15a42c663f5340c0800dac2c94f7ab6463257baa7c741812473d1de8e0",
+      "size": 1082
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_night.py",
+      "sha256": "a63628574c53852b040a6cec1329c50efe5ec75d33da46ee68c19007b0fa4256",
+      "size": 8799
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_props.py",
+      "sha256": "212c31d915540a9b80c85a868e47e461e29565afee3583fe22554cd73727b8e2",
+      "size": 18910
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_relief_fixes.py",
+      "sha256": "8a733b5735d0c193f6e69ce101c2bc4ff490b885f02f03898998e32359706db9",
+      "size": 29587
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_relief_lines.py",
+      "sha256": "77d9070df5a0a12c0e7804dba6f20211d63021642d92f550ef3c27491a944495",
+      "size": 32768
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_sign_mask.py",
+      "sha256": "dc401ed04757f7ff462193875fa1f5769e3ee316db5ed0f98d6d65c106bf213f",
+      "size": 5796
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_terrace_learn.py",
+      "sha256": "2b479b6d2f07dfb6c16f2d24953d7e7cd9f32972470137fed9119806c2483a41",
+      "size": 28459
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_terraces.py",
+      "sha256": "0056da81cdc2d020455aef41d18ab596e10cd157aebf302eebc9db584e5a6691",
+      "size": 333498
+    },
+    {
+      "path": "payload/voxelgen/scripts/voxel_windows.py",
+      "sha256": "3a7eede0c19bb8b086d4b16c51f5bcffa31b76db8a639fe60373f263c43b0b68",
+      "size": 13943
+    },
+    {
+      "path": "payload/voxelgen/src/voxel/voxel_regions.h",
+      "sha256": "b0cc5947589cdf01c07385df9d7e6f244fb69425291e3109ae3c56a5bc96788e",
+      "size": 1627
+    },
+    {
+      "path": "python/emerald3ds_builder/__init__.py",
+      "sha256": "8927012cc658a3010efd18bda15b34c91370e14e0a0aa01afaa7f8691a35b832",
+      "size": 107
+    },
+    {
+      "path": "python/emerald3ds_builder/build.py",
+      "sha256": "de7e704bf65492ed45959ef05252bb2fef188d4dcd84e6beb2f6cb70cf7f8dd5",
+      "size": 18163
+    },
+    {
+      "path": "python/emerald3ds_builder/errors.py",
+      "sha256": "0e0b05fd9747b7d1b2094c22733cbbb04995e93eea34016d3ac3eb7a97e677ed",
+      "size": 720
+    },
+    {
+      "path": "python/emerald3ds_builder/followers.py",
+      "sha256": "e1418eb124cccaee94f3506e64875704dbe87d67b1fe8b287ab4937c6d50dc72",
+      "size": 17869
+    },
+    {
+      "path": "python/emerald3ds_builder/followers_sources.py",
+      "sha256": "fe4d28e57825db74a794d9745d9e622cbb22f9c539e5ed6dafaf9908d805fed7",
+      "size": 106198
+    },
+    {
+      "path": "python/emerald3ds_builder/pak.py",
+      "sha256": "7bd4a6fdfe8cd0933a36c0dd59fec9446fbaeb2b909b6170eb82c7726324b80f",
+      "size": 8701
+    },
+    {
+      "path": "python/emerald3ds_builder/precompiled.py",
+      "sha256": "8e7b1e16b4550f8574172b5ea43fda7fdc5c42ed1e71569c61614b616444272a",
+      "size": 19369
+    },
+    {
+      "path": "python/emerald3ds_builder/recipe.py",
+      "sha256": "c637acf32a58cfa7e0cdacf7c49428bb5e3558b40e7d47f87d0cfc3aa5d81b22",
+      "size": 15247
+    },
+    {
+      "path": "python/emerald3ds_builder/rom.py",
+      "sha256": "3f602ad602c73126d6314f646dfd2a4b9286d2d4d1e868c1819070e1ebcf5b23",
+      "size": 10763
+    },
+    {
+      "path": "python/emerald3ds_builder/voxel.py",
+      "sha256": "7eb5247bce604882e5bd91fcb52d69679de75698584aeee304ded9a74b1c29c2",
+      "size": 11057
+    },
+    {
+      "path": "python/emerald3ds_builder/vtree.py",
+      "sha256": "46ed040acb2a258dc53c9eaa6557b526e1fa9e12ceb7aa0399f637c908b63f74",
+      "size": 8609
+    },
+    {
+      "path": "python/emerald3ds_builder/web.py",
+      "sha256": "26624439c0628dd7376f51e63ac31d9fb4a7114953d10958326a4c2084483070",
+      "size": 6397
+    },
+    {
+      "path": "python/emerald3ds_builder/webmanifest.py",
+      "sha256": "8432f77db2250378360a944f547e6bdede23735ffac3d8d29315e2ec4f4e89b2",
+      "size": 11085
+    }
+  ],
+  "install": {
+    "directory": "switch/emerald-nx2",
+    "files": [
+      "emerald-nx2.nro",
+      "emerald-game.nro",
+      "emerald3ds.pak"
+    ]
+  },
+  "kind": "emerald3ds-web-payload",
+  "packSchema": 1,
+  "pyodideCompatibility": {
+    "inprocessGenerators": true,
+    "subprocess": false
+  },
+  "pythonRuntime": {
+    "minimumVersion": "3.11",
+    "packages": [
+      "pillow"
+    ],
+    "stdlib": [
+      "lzma",
+      "zlib"
+    ]
+  },
+  "recipeRelease": "v0.6.1-NX2-r1",
+  "releaseTag": "v0.6.1-NX2-r1",
+  "releaseVersion": "0.6.1-NX2-r1",
+  "schemaVersion": 1,
+  "supportedRoms": [
+    {
+      "code": "BPEE",
+      "language": "en",
+      "name": "Pokemon Emerald (USA, Europe)",
+      "region": "USA, Europe",
+      "sha1": "f3ae088181bf583e55daf962a92bb46f4f1d07b7"
+    }
+  ],
+  "target": "switch2",
+  "variants": [
+    {
+      "assets": {
+        "recipe": {
+          "path": "payload/it/emerald3ds.recipe",
+          "sha256": "d014c24b6b17221eeac4a7bbf43ada58d3f92253981ee744702453e8ceb65e38",
+          "size": 1980072
+        },
+        "smdh": {
+          "path": "payload/it/emerald-nx2.nro",
+          "releaseAsset": "emerald-nx2.nro",
+          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "size": 390342
+        },
+        "threeDsx": {
+          "path": "payload/it/emerald-game.nro",
+          "releaseAsset": "emerald-game-it.nro",
+          "sha256": "57473d7bf551e5744572073db969eed334e7cf711d750565c2e59afc7551031f",
+          "size": 25486534
+        }
+      },
+      "dataAbi": "ffc1a5ee",
+      "recipeRelease": "v0.6.1-NX2-r1",
+      "rom": {
+        "code": "BPEI",
+        "language": "it",
+        "name": "Pokemon Emerald (Italy)",
+        "region": "Italy",
+        "sha1": "1692db322400c3141c5de2db38469913ceb1f4d4"
+      }
+    },
+    {
+      "assets": {
+        "recipe": {
+          "path": "payload/es/emerald3ds.recipe",
+          "sha256": "7c63d248f1f6804d4f312f6544a78067b58033694d10567fc61a59ac68d3b1d6",
+          "size": 1993604
+        },
+        "smdh": {
+          "path": "payload/es/emerald-nx2.nro",
+          "releaseAsset": "emerald-nx2.nro",
+          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "size": 390342
+        },
+        "threeDsx": {
+          "path": "payload/es/emerald-game.nro",
+          "releaseAsset": "emerald-game-es.nro",
+          "sha256": "84880ceab12836da63fbf4ea6f9b09baae1e338273efb280864c0c218683799e",
+          "size": 25486534
+        }
+      },
+      "dataAbi": "ad370800",
+      "recipeRelease": "v0.6.1-NX2-r1",
+      "rom": {
+        "code": "BPES",
+        "language": "es",
+        "name": "Pokemon Emerald (Spain)",
+        "region": "Spain",
+        "sha1": "fe1558a3dcb0360ab558969e09b690888b846dd9"
+      }
+    },
+    {
+      "assets": {
+        "recipe": {
+          "path": "payload/fr/emerald3ds.recipe",
+          "sha256": "2db80f5b7c5f8cf61553855665e6ead4b1e05901e353b1d11dc244da668503fc",
+          "size": 1988528
+        },
+        "smdh": {
+          "path": "payload/fr/emerald-nx2.nro",
+          "releaseAsset": "emerald-nx2.nro",
+          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "size": 390342
+        },
+        "threeDsx": {
+          "path": "payload/fr/emerald-game.nro",
+          "releaseAsset": "emerald-game-fr.nro",
+          "sha256": "c5fa3d85abfdf9087e04eb04e5b843cbdb876b41546901be860db1ca1fe3009c",
+          "size": 25486534
+        }
+      },
+      "dataAbi": "f2a332e7",
+      "recipeRelease": "v0.6.1-NX2-r1",
+      "rom": {
+        "code": "BPEF",
+        "language": "fr",
+        "name": "Pokemon Emerald (France)",
+        "region": "France",
+        "sha1": "ca666651374d89ca439007bed54d839eb7bd14d0"
+      }
+    },
+    {
+      "assets": {
+        "recipe": {
+          "path": "payload/de/emerald3ds.recipe",
+          "sha256": "897d14a6d140f27b5b076558452515aa3a86de8b4b2719fe01f2977923326724",
+          "size": 1987872
+        },
+        "smdh": {
+          "path": "payload/de/emerald-nx2.nro",
+          "releaseAsset": "emerald-nx2.nro",
+          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "size": 390342
+        },
+        "threeDsx": {
+          "path": "payload/de/emerald-game.nro",
+          "releaseAsset": "emerald-game-de.nro",
+          "sha256": "5c2e430249539b6d36994638d931a815e769b012cda4c2e2a257d240ab00014a",
+          "size": 25490630
+        }
+      },
+      "dataAbi": "fa41c659",
+      "recipeRelease": "v0.6.1-NX2-r1",
+      "rom": {
+        "code": "BPED",
+        "language": "de",
+        "name": "Pokemon Emerald (Germany)",
+        "region": "Germany",
+        "sha1": "61c2eb2b380b1a75f0c94b767a2d4c26cd7ce4e3"
+      }
+    }
+  ]
+}

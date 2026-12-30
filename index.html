@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emerald NX2 — Switch 2 Port Builder</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Pixelify+Sans:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <span class="switch" role="group" aria-label="Language"><button type="button" data-lang="en">English</button><button type="button" data-lang="it">Italiano</button></span>
+  <img class="logo" src="logo.png" alt="" width="190" height="128">
+  <h1>Emerald <span>NX2</span></h1>
+  <p class="lead" data-t="lead">Start from your Pokémon Emerald dump and get a folder ready to copy to your Switch 2 SD Card.</p>
+  <span class="pill" id="versionPill">…</span>
+  <h2 class="kind">WEB BUILDER - SWITCH&nbsp;2</h2>
+</header>
+
+<main>
+  <section class="card notes">
+    <h2 data-t="before">Before you start</h2>
+    <ul>
+      <li data-t="note1">You need a clean dump of your own cartridge.</li>
+      <li data-t="note2">The first run downloads the tools and the follower sprites.</li>
+      <li data-t="note3">The generated files contain game data: keep them to yourself, do not share them.</li>
+      <li data-t="note4">Provided as is. You take full responsibility for its use.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">1</span><span data-t="s1">Choose your ROM</span></h2>
+    <div class="lang">
+      <p><span data-t="gameLang" class="k">Game language:</span> <strong data-t="gameName">English, Italian, Spanish, French or German</strong> <span data-t="needs">· detected from your ROM</span></p>
+    </div>
+    <label class="drop" id="drop" tabindex="0">
+      <svg class="file" viewBox="0 0 48 58" aria-hidden="true" fill="currentColor"><path d="M8 1h17v18a8 8 0 0 0 8 8h14v22a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V9a8 8 0 0 1 8-8z"/><path d="M30 1.5 46.5 22H33a3 3 0 0 1-3-3z"/></svg>
+      <span class="drop-title" id="dropTitle" data-t="drop">Drop your .gba ROM here</span>
+      <span class="drop-note" data-t="dropNote">a .zip holding a single .gba also works</span>
+      <span class="btn" data-t="choose">Choose ROM</span>
+      <input id="rom" type="file" accept=".gba,.zip" hidden>
+    </label>
+    <div class="privacy">
+      <p><strong data-t="privacyStrong">Your ROM stays on your device.</strong> <span data-t="privacy">Only this page reads it: it is not uploaded anywhere.</span></p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">2</span><span data-t="s2">Build</span></h2>
+    <div class="actions">
+      <button class="btn primary" id="build" type="button" data-t="build" disabled>Build the folder</button>
+    </div>
+    <div id="work" class="work" hidden>
+      <ol class="steps" id="steps">
+        <li data-step="rom" data-t="stepRom">ROM check</li>
+        <li data-step="data" data-t="stepData">Game data</li>
+        <li data-step="scenery" data-t="stepScenery">3D scenery and follower</li>
+        <li data-step="verify" data-t="stepVerify">Verify and ZIP</li>
+      </ol>
+      <progress id="progress" max="100" value="0"></progress>
+      <p class="status" id="status" role="status"></p>
+    </div>
+    <p class="error" id="error" role="alert" hidden></p>
+    <p class="scroll-hint"><span data-t="scrollHint">Scroll down to download</span><span class="arrow" aria-hidden="true">↓</span></p>
+  </section>
+
+  <section class="card">
+    <h2><span class="num">3</span><span data-t="s3">Copy to the SD card</span></h2>
+    <p data-t="doneText">Extract the ZIP to the root of the SD card: you will find switch/emerald-nx2.</p>
+    <p class="result" data-t="result">Result:</p>
+    <pre class="tree">switch/emerald-nx2/
+├── emerald-nx2.nro
+├── emerald-game.nro
+├── data/
+├── emerald3ds.pak
+├── settings.txt*
+├── resolution.txt*
+└── LICENSES.txt</pre>
+    <div class="optional">
+      <p data-t="optTitle">* Note: settings.txt and resolution.txt are built in.</p>
+      <ul>
+        <li><code>settings.txt</code>: <span data-t="optSettings"><strong>INCLUDED</strong>
+The settings tuned for Switch 2 are part of the game.
+You can change them in the game's options.</span></li>
+        <li><code>resolution.txt</code>: <span data-t="optRes"><strong>INCLUDED</strong>
+4K in docked mode and 1080p in handheld mode. For 1080p docked and 720p handheld, write 1080 720 in the file.</span></li>
+      </ul>
+    </div>
+    <div id="done" class="done" hidden>
+      <p class="done-title" data-t="done">Done!</p>
+      <a class="btn primary" id="download" download="EmeraldNX2.zip" data-t="download">Download the ZIP</a>
+      <p class="size" id="size"></p>
+    </div>
+  </section>
+
+  <p class="credit"><span data-t="basedOn">Based on</span> <a href="https://github.com/ZallaxDev/emerald-3ds" rel="noopener">Emerald 3DS</a> <span data-t="by">by Zallax and contributors, and on</span>
+    <a href="https://github.com/eonlynx/emerald-nx" rel="noopener">Emerald NX</a> <span data-t="author">by</span> eonlynx. <span data-t="modified">Emerald NX2 is a modified port for Switch 2, shared under the same</span> <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a><span data-t="licence"> licence. A fan project, not affiliated with Nintendo, Game Freak or The Pokémon Company.</span></p>
+  <p class="credit legal" data-t="legal">This site does not host or distribute ROMs: your dump is read only inside your browser, is never uploaded, and the game data is generated from it into the ZIP saved on your computer. You need your own legally obtained copy of the game.</p>
+  <p class="credit legal"><span data-t="poweredBy">Web builder powered by the</span> <a href="https://github.com/ZallaxDev/emerald-3ds" rel="noopener">Emerald 3DS builder</a> <span data-t="and">and</span> <a href="https://pyodide.org" rel="noopener">Pyodide</a>. <span data-t="design">Design inspired by</span> <a href="https://emerald-3ds.com" rel="noopener">emerald-3ds.com</a> <span data-t="and">and</span> <a href="https://stevensnd.github.io/nfsmw-nx-installer/" rel="noopener">nfsmw-nx installer</a> <span data-t="byStevens">by StevensND.</span></p>
+  <p class="credit legal" data-t="logoCredit">Original Logo By Zallax - Adapted to Switch 2</p>
+  <p class="credit"><span data-t="github">Emerald NX2 on GitHub:</span> <a href="https://github.com/vFxMz" rel="noopener">vFxMz</a></p>
+</main>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
