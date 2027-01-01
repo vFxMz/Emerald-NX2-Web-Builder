@@ -3,24 +3,24 @@
     "ciaForwarder": null,
     "recipe": {
       "path": "payload/emerald3ds.recipe",
-      "sha256": "db598bf44f672d88913c2e07289fac7985ee3ccbca78b4349c0582b4b1da8353",
-      "size": 1980400
+      "sha256": "c718f2884f6a97fdf292c568162d74eb692711182468d43468287a5c96bcbffe",
+      "size": 1971996
     },
     "smdh": {
       "path": "payload/emerald-nx2.nro",
       "releaseAsset": "emerald-nx2.nro",
-      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
       "size": 390342
     },
     "threeDsx": {
       "path": "payload/emerald-game.nro",
       "releaseAsset": "emerald-game.nro",
-      "sha256": "179b7ef17caa128a591aea98d32a158d5f528d75d8c1aee56369f0f3f36fe79b",
-      "size": 25482438
+      "sha256": "ddddf458f0d9ba16c3d3824d0d3df51591f49b342d204671b0ce59aa32e139d5",
+      "size": 25486534
     }
   },
   "builderVersion": "0.6.0",
-  "dataAbi": "5367b5c6",
+  "dataAbi": "ed843618",
   "entrypoint": {
     "apiVersion": 2,
     "function": "run_web_build",
@@ -50,22 +50,22 @@
     },
     {
       "path": "payload/data/assets/asset_index.bin",
-      "sha256": "a9609cfb8dc0e259ece402d9c1447d52ae95d1fe15e999eeda955a735879da06",
+      "sha256": "247b8aecfa448af8dae09c1b79e0fa30f2caa8ea702e489afdef232fdb66e7c1",
       "size": 77508
     },
     {
       "path": "payload/data/assets/asset_map.txt",
-      "sha256": "ac97a731c5b3967dd503756ecaa86b99e4bd1e0bbcbaf7594f2f00e57e924aea",
+      "sha256": "ac0131f8284e7d6ef5c77c1689d7ce5dd35fc1373ce2ca1d10b09bf610b2a247",
       "size": 402267
     },
     {
       "path": "payload/data/assets/asset_ptr_index.bin",
-      "sha256": "318371bde24548db8460370f60d5a5238f603bfd3c43dba83beaabf5b2d4ca5b",
+      "sha256": "040032c9b25098b063a928828cd964d492ce4d4be5667d6431c490ba7fc47b21",
       "size": 16068
     },
     {
       "path": "payload/data/assets/asset_ptr_map.txt",
-      "sha256": "6a56f8d26aeebf6a18f32efdf1b2901db5dca432494c8400ee4ec32645371065",
+      "sha256": "95a96c8d5fcd7a72b901b9dec62114da8a8d2e11115d44da6a5b11e62382987f",
       "size": 37511
     },
     {
@@ -95,22 +95,22 @@
     },
     {
       "path": "payload/data/engine/abi.bin",
-      "sha256": "59362a454989e56b07ebc79573a7104b0835abdab70bb9aae01795d75f3f168f",
+      "sha256": "02b6c38903b2647343df9b41061d9d88a5d5e8ee12086c17f1813fd6b2cff268",
       "size": 4
     },
     {
       "path": "payload/data/engine/build_id.bin",
-      "sha256": "a870aeaab87478214d2d12bd48d130a781643d324335d6d9c91721f21173b2cf",
+      "sha256": "c6a6401035af36e843e2c66785a852d10e81c760d471de4d4866c521402e8da6",
       "size": 32
     },
     {
       "path": "payload/data/gamedata/gamedata.rel",
-      "sha256": "a73d9b2fba6ebd757c1ad3ae89f5d3ab6e47962d5e2199b3d0fa6d0d4fae2808",
+      "sha256": "f054ceb205ad74ae19db5ba9312d8677d8e951e6b63242c9ea905777d4834665",
       "size": 181916
     },
     {
       "path": "payload/data/scripts/scripts.rel",
-      "sha256": "6f93027578c6057131e7aa875364b6c789c56a70d8f85770c2f64e57b95c30db",
+      "sha256": "e0e3b90286ba821178c3e862a1a60785927a0f4ba4e20c535fe22505a40a75de",
       "size": 100440
     },
     {
@@ -120,7 +120,7 @@
     },
     {
       "path": "payload/data/sound/songs.rel",
-      "sha256": "ba5fbca8ad8d0087688e56827d6f9b37686a45abef0ac948874bb74c7cc030e4",
+      "sha256": "639496b35a1eae8945ebd39f4079d6bba4d135e662891f473670f2d6723b6d49",
       "size": 43992
     },
     {
@@ -130,22 +130,22 @@
     },
     {
       "path": "payload/de/data/assets/asset_index.bin",
-      "sha256": "265fb2f44179008f33987e0ac4b65580a728951ad65aca60100a65d7bde5c44d",
+      "sha256": "dd840ec1caec5532ac8096deecdd6a9e3e2c12fe1cee36858a65bbc56b4186ae",
       "size": 77124
     },
     {
       "path": "payload/de/data/assets/asset_map.txt",
-      "sha256": "5a0406f753c638067e9b9afbd0f1314579546dc1e0f1d5100028abedeeb27d31",
+      "sha256": "050b9a8b372ed145214a9320c970c7e44c4bc203ba18d015af59f73352bbdea8",
       "size": 399888
     },
     {
       "path": "payload/de/data/assets/asset_ptr_index.bin",
-      "sha256": "97f3411cd0bfeedd77a37244db297305ae41a3e15df352e4ab445731133075ed",
+      "sha256": "10e5a1cd10bbb652cadd4d90c95a93ece36e9b520b408d9e9fb133506819625a",
       "size": 16068
     },
     {
       "path": "payload/de/data/assets/asset_ptr_map.txt",
-      "sha256": "a311d327f5e51e7e280f793e41709017b42cbbebb77664a34c184b89edabe981",
+      "sha256": "f135791056da9ce6592fd6184f2e18ab4609755a3764ef7f7c5018681a8506d4",
       "size": 37511
     },
     {
@@ -175,22 +175,22 @@
     },
     {
       "path": "payload/de/data/engine/abi.bin",
-      "sha256": "426abad7e672c56050b1f3c11899310ba0955cfad1bed5fbb3b0e48f9f52623b",
+      "sha256": "48d23ea0d9113d575adb1f28c3bf931fe214ae17af8e2bc6d845f4cd50c2b1c8",
       "size": 4
     },
     {
       "path": "payload/de/data/engine/build_id.bin",
-      "sha256": "9e9b54f0c94af9cd9f0f3e4402dbbf0f1c6d26ebc22b052456aa9b934786df56",
+      "sha256": "24519dfa486abf24f849ef3a025c419bf668fc968f001cd89399b6fe43d71e17",
       "size": 32
     },
     {
       "path": "payload/de/data/gamedata/gamedata.rel",
-      "sha256": "b7c02b935d1d486fb3bbf8a1cd3fb9b7421bc6a76b7357add09ae090e5e09030",
+      "sha256": "402282f62b4e3a6824f22382e7cd4ac42d5d51c401d91131d8f8061cf2bb9b6d",
       "size": 181740
     },
     {
       "path": "payload/de/data/scripts/scripts.rel",
-      "sha256": "df4f2be98ce1dc8ca893b53ebde8198f41d32d374ad8d2a473d25ebe7725aab5",
+      "sha256": "c8e2e80758896fe49b4647629df65a74e4a86425d9bbec64829de4a39c79c9c7",
       "size": 100440
     },
     {
@@ -200,7 +200,7 @@
     },
     {
       "path": "payload/de/data/sound/songs.rel",
-      "sha256": "7f531f83f212ef7dae05e190cb16fa17a26159e38d8d2052e775a936eabcde61",
+      "sha256": "c10096adcde357dbd133909d554fa6ccb71ff7cf43bbe184d5bbd666a2957a89",
       "size": 43992
     },
     {
@@ -210,18 +210,18 @@
     },
     {
       "path": "payload/de/emerald-game.nro",
-      "sha256": "5c2e430249539b6d36994638d931a815e769b012cda4c2e2a257d240ab00014a",
+      "sha256": "fd07a8bff5be6197f76d9f6f990130c9d334bd6176d775dc2a15c80e76b44f7a",
       "size": 25490630
     },
     {
       "path": "payload/de/emerald-nx2.nro",
-      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
       "size": 390342
     },
     {
       "path": "payload/de/emerald3ds.recipe",
-      "sha256": "897d14a6d140f27b5b076558452515aa3a86de8b4b2719fe01f2977923326724",
-      "size": 1987872
+      "sha256": "0bc602bf8979597842158b2d8cac0281471437c8bdccaff1da6b2bad426eaeec",
+      "size": 1990792
     },
     {
       "path": "payload/defaults/resolution.txt",
@@ -235,37 +235,37 @@
     },
     {
       "path": "payload/emerald-game.nro",
-      "sha256": "179b7ef17caa128a591aea98d32a158d5f528d75d8c1aee56369f0f3f36fe79b",
-      "size": 25482438
+      "sha256": "ddddf458f0d9ba16c3d3824d0d3df51591f49b342d204671b0ce59aa32e139d5",
+      "size": 25486534
     },
     {
       "path": "payload/emerald-nx2.nro",
-      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
       "size": 390342
     },
     {
       "path": "payload/emerald3ds.recipe",
-      "sha256": "db598bf44f672d88913c2e07289fac7985ee3ccbca78b4349c0582b4b1da8353",
-      "size": 1980400
+      "sha256": "c718f2884f6a97fdf292c568162d74eb692711182468d43468287a5c96bcbffe",
+      "size": 1971996
     },
     {
       "path": "payload/es/data/assets/asset_index.bin",
-      "sha256": "8a53dfc90e1c071dfa1111fa91c23cf5b7ef5e6da8a7cb1aa84986f9443e1d9e",
+      "sha256": "88461a3c1beedbd2ece235fff386f8af7c0a6a69b57b6f9b2c2bd148df4e5d2b",
       "size": 77136
     },
     {
       "path": "payload/es/data/assets/asset_map.txt",
-      "sha256": "df3d3c055a7e7357a3d1f90759f9fc5b63b1dbbfbdb3373f988cb89f861c4c2c",
+      "sha256": "24f93f7dce97f01fe66dfdfd195775bf68b0db8607edf419abbf07337f8127d2",
       "size": 399949
     },
     {
       "path": "payload/es/data/assets/asset_ptr_index.bin",
-      "sha256": "e5081f794aad645d742a36d9cc758b4b61326cddac3de1f999da22fe7ac0e11f",
+      "sha256": "9b962f229b4de4740c2998dcd189738ae2ff37902953936a74466da7336be060",
       "size": 16068
     },
     {
       "path": "payload/es/data/assets/asset_ptr_map.txt",
-      "sha256": "43e0a4388d2708a9f3fbe29e9b3a1611776b3ea66895c835ae4d99345a5f840f",
+      "sha256": "152449f213fbbbaa4dfcb85750eb26a931595866f4352d1698ac3a6a753288a2",
       "size": 37511
     },
     {
@@ -295,22 +295,22 @@
     },
     {
       "path": "payload/es/data/engine/abi.bin",
-      "sha256": "91bc459f64a3e42c97bb527801b7084936e1e0ed5fb12cc5666df4c1c378c01f",
+      "sha256": "e6d6182f0dd0f4bba8d96f1a2345b900c771d18405654a69fa92008674913bdf",
       "size": 4
     },
     {
       "path": "payload/es/data/engine/build_id.bin",
-      "sha256": "fff47f76f73bc785c3f2c1b1d5e7bc007dcc92c85e13a390dc7dae674815afb9",
+      "sha256": "1f218ab86bc8138753561c3d003b7e784f7bf6dfe696dfb1242978c9a6a4d023",
       "size": 32
     },
     {
       "path": "payload/es/data/gamedata/gamedata.rel",
-      "sha256": "59a05698117ebc629f89e6a11b1c4e9458626c34524e296c4a428c37f5c68e0a",
+      "sha256": "47d556541d0704b08ce66cd526c0e097d74fc8bcd47cba26f1f4d2b6d857f65a",
       "size": 181720
     },
     {
       "path": "payload/es/data/scripts/scripts.rel",
-      "sha256": "b6d5f7a444fd71f94125f910942a417779d336a052339a9ad650929883bdbf8b",
+      "sha256": "ce7a0f412032fe214133eea9caac7dc9ca2a485ab2da556fc7553479ed76e08e",
       "size": 100440
     },
     {
@@ -320,7 +320,7 @@
     },
     {
       "path": "payload/es/data/sound/songs.rel",
-      "sha256": "fabae127dcd4c253dd9996b3c12d51234d2ccd8e0996ddf316fb8f32f1167172",
+      "sha256": "485250bc663ba33d97ad9e85488d6c5973c63cc76c641c16ab81e798e113bb28",
       "size": 43992
     },
     {
@@ -330,37 +330,37 @@
     },
     {
       "path": "payload/es/emerald-game.nro",
-      "sha256": "84880ceab12836da63fbf4ea6f9b09baae1e338273efb280864c0c218683799e",
+      "sha256": "895ce7bc1361ec9be58aef66e05d7971d26e38b104025854342222ad20bb8497",
       "size": 25486534
     },
     {
       "path": "payload/es/emerald-nx2.nro",
-      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
       "size": 390342
     },
     {
       "path": "payload/es/emerald3ds.recipe",
-      "sha256": "7c63d248f1f6804d4f312f6544a78067b58033694d10567fc61a59ac68d3b1d6",
-      "size": 1993604
+      "sha256": "57a5f9950c2d70deebb53e857d1b27c0379784e47df1c1130e9490743a9ade77",
+      "size": 1988320
     },
     {
       "path": "payload/fr/data/assets/asset_index.bin",
-      "sha256": "19282e70fc015462aeb0d7ec7707b185bd18bcb33616e99ceadfd7c0c3b1dbfb",
+      "sha256": "a1ab674c4357e81b756cc1fc2b7df878a7e0541b5328da5945d4774bf0a130bd",
       "size": 77136
     },
     {
       "path": "payload/fr/data/assets/asset_map.txt",
-      "sha256": "79f2c493f4d607c74e16c05c09562f040005599b82616368d5fd0a477a1493e2",
+      "sha256": "a410c235c8b4e67c8f5a5ef9c2b36accd9eb496767b06ea701746eb3f6a82bab",
       "size": 399948
     },
     {
       "path": "payload/fr/data/assets/asset_ptr_index.bin",
-      "sha256": "874de4b574def0c166212dc3b260ab10223169e7b1f0942af7fd99b3917039cd",
+      "sha256": "c68169c054220559f261620e0e49e2323ecece1ab75d1f267235a1f4e380b995",
       "size": 16068
     },
     {
       "path": "payload/fr/data/assets/asset_ptr_map.txt",
-      "sha256": "d36e458b9e03379d99babf320dd88d54d19edf3bacc046df4123f01e9bfeea84",
+      "sha256": "7e0cb8f01c54be98f7eeb88638610f9b77a7431fbe82aea81c7fbf24e20e952c",
       "size": 37511
     },
     {
@@ -390,22 +390,22 @@
     },
     {
       "path": "payload/fr/data/engine/abi.bin",
-      "sha256": "cd7da46acf1472c786b46224046f80f1cb75450ad0b8e984222caead9eb0d207",
+      "sha256": "8a29ae943b483beee1a925c027829fc393380325e54948c62dd2430f93a665d4",
       "size": 4
     },
     {
       "path": "payload/fr/data/engine/build_id.bin",
-      "sha256": "391c15e6208a4b32cff2c1bb5e777a8a2846a25dde64269b76e0199040f86f88",
+      "sha256": "a736f56cc04c8852b02b0da25235686a2c4fb2291955ecccc9dbf8dc71b4cc2d",
       "size": 32
     },
     {
       "path": "payload/fr/data/gamedata/gamedata.rel",
-      "sha256": "dfb3c623735fc657b863c222309be22c2c9480678daff18d202580e003aec191",
+      "sha256": "ffd7a46b4b99a1cf59edc5503792213068054c10d05ca5860bb2d839e3df3826",
       "size": 181720
     },
     {
       "path": "payload/fr/data/scripts/scripts.rel",
-      "sha256": "8df5c809268b938b89471eabbec571887252b8ba8142642bab5b95a57fdffbf9",
+      "sha256": "b63d3f1191e7f0aec5dc4778487b83aab7dca5929335d1fa24e00ca3cf978350",
       "size": 100440
     },
     {
@@ -415,7 +415,7 @@
     },
     {
       "path": "payload/fr/data/sound/songs.rel",
-      "sha256": "d1a6c158fec91577e1b7620e79d1ac5d62443501a3159c19b170528160f8aada",
+      "sha256": "1392f5e61b544f59b8244969514cc05c94ac760732f897b77cc60d4108ad987a",
       "size": 43992
     },
     {
@@ -425,37 +425,37 @@
     },
     {
       "path": "payload/fr/emerald-game.nro",
-      "sha256": "c5fa3d85abfdf9087e04eb04e5b843cbdb876b41546901be860db1ca1fe3009c",
-      "size": 25486534
+      "sha256": "ac8211a18ae349d891cf8886ef6e09aa7e0cddfe2555fb286a0f3c2a5ce28254",
+      "size": 25490630
     },
     {
       "path": "payload/fr/emerald-nx2.nro",
-      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
       "size": 390342
     },
     {
       "path": "payload/fr/emerald3ds.recipe",
-      "sha256": "2db80f5b7c5f8cf61553855665e6ead4b1e05901e353b1d11dc244da668503fc",
-      "size": 1988528
+      "sha256": "1d57fdc785c5e3f569405b6d7d367a0ba4f6e17ec0198b563e51989cc341420d",
+      "size": 1990028
     },
     {
       "path": "payload/it/data/assets/asset_index.bin",
-      "sha256": "7aea75dbd7ef773ce0ede173c57be8d486c96770a908774659e7d26539699b55",
+      "sha256": "b7a2a9c307b7900435a05aacebfe244fbe7cd486f38e54bcbfd56bdd4ce2797a",
       "size": 77136
     },
     {
       "path": "payload/it/data/assets/asset_map.txt",
-      "sha256": "0a6770ab10092c5b8dca5bfe1b0d6e47b34269d9e377d6cb45cc9a2f7e8a5e30",
+      "sha256": "c3aceb415064a79f530014d37d21e62d292dbb661869be08afc7a1ddd04b7edf",
       "size": 399949
     },
     {
       "path": "payload/it/data/assets/asset_ptr_index.bin",
-      "sha256": "029564a09574472457eb9945955631a68789d13756d5bc95152b1fe556690319",
+      "sha256": "e3eb3ca81d030107b82197d13ea40e614400dcee7ad111e2b2ad06224b02042d",
       "size": 16068
     },
     {
       "path": "payload/it/data/assets/asset_ptr_map.txt",
-      "sha256": "26e63e0320971cd061980e6e01ee9b0264d89350e983a6882e563260ad3abca7",
+      "sha256": "9d790d7bcb2a6d36ebab390c829d4d797d8c9df6e2c2b116f180f6d0a63cf465",
       "size": 37511
     },
     {
@@ -485,22 +485,22 @@
     },
     {
       "path": "payload/it/data/engine/abi.bin",
-      "sha256": "2adcb437df8c649718d1940063ae36221b9a86bb0852968d2603a357ee392a6f",
+      "sha256": "179d25c2694f062b90e667fa8a8a8fb4bce6737a49947d75aa5d291f9db1b297",
       "size": 4
     },
     {
       "path": "payload/it/data/engine/build_id.bin",
-      "sha256": "1a2ff2b493a8b2ccc5ad5316d8cdfa088d2a22e339f12ca0ec74ddc145fdbc09",
+      "sha256": "071050cd7d8f6457114c43259c63c3368474f597ff15e01726e7643abccfdd29",
       "size": 32
     },
     {
       "path": "payload/it/data/gamedata/gamedata.rel",
-      "sha256": "a2786bd9436ea6033c879b4414d29f3b1fea634374117c89b9d5e860162437cc",
+      "sha256": "753b50293c41592c4fafd731a313d37792ffad60f47f1381352aaefa6b46b928",
       "size": 181720
     },
     {
       "path": "payload/it/data/scripts/scripts.rel",
-      "sha256": "07ff56d52a7324342892f47a50d3388c888f23112fa03405099cac7f621729fd",
+      "sha256": "e9b71e3f3f17b837ea310b34005eb9c95e1b3d75f18b83898f36d6ac3da7aca6",
       "size": 100440
     },
     {
@@ -510,7 +510,7 @@
     },
     {
       "path": "payload/it/data/sound/songs.rel",
-      "sha256": "d1a6c158fec91577e1b7620e79d1ac5d62443501a3159c19b170528160f8aada",
+      "sha256": "1392f5e61b544f59b8244969514cc05c94ac760732f897b77cc60d4108ad987a",
       "size": 43992
     },
     {
@@ -520,18 +520,18 @@
     },
     {
       "path": "payload/it/emerald-game.nro",
-      "sha256": "57473d7bf551e5744572073db969eed334e7cf711d750565c2e59afc7551031f",
-      "size": 25486534
+      "sha256": "492b07a55b4cc9e8a525acbdca95075d619192d1a6b7eb86992a27227ecbbb11",
+      "size": 25490630
     },
     {
       "path": "payload/it/emerald-nx2.nro",
-      "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+      "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
       "size": 390342
     },
     {
       "path": "payload/it/emerald3ds.recipe",
-      "sha256": "d014c24b6b17221eeac4a7bbf43ada58d3f92253981ee744702453e8ceb65e38",
-      "size": 1980072
+      "sha256": "71f930ef48f1e5b2cbd45bd6cc25833c32eaad3ba7de8050a9d0ef9dfe10f090",
+      "size": 1983536
     },
     {
       "path": "payload/voxelgen/assets/voxel/relief_fixes.json",
@@ -773,9 +773,9 @@
       "zlib"
     ]
   },
-  "recipeRelease": "v0.6.1-NX2-r1",
-  "releaseTag": "v0.6.1-NX2-r1",
-  "releaseVersion": "0.6.1-NX2-r1",
+  "recipeRelease": "v0.6.1-NX2-r1-hotfix",
+  "releaseTag": "v0.6.1-NX2-r1-hotfix",
+  "releaseVersion": "0.6.1-NX2-r1-hotfix",
   "schemaVersion": 1,
   "supportedRoms": [
     {
@@ -792,24 +792,24 @@
       "assets": {
         "recipe": {
           "path": "payload/it/emerald3ds.recipe",
-          "sha256": "d014c24b6b17221eeac4a7bbf43ada58d3f92253981ee744702453e8ceb65e38",
-          "size": 1980072
+          "sha256": "71f930ef48f1e5b2cbd45bd6cc25833c32eaad3ba7de8050a9d0ef9dfe10f090",
+          "size": 1983536
         },
         "smdh": {
           "path": "payload/it/emerald-nx2.nro",
           "releaseAsset": "emerald-nx2.nro",
-          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
           "size": 390342
         },
         "threeDsx": {
           "path": "payload/it/emerald-game.nro",
           "releaseAsset": "emerald-game-it.nro",
-          "sha256": "57473d7bf551e5744572073db969eed334e7cf711d750565c2e59afc7551031f",
-          "size": 25486534
+          "sha256": "492b07a55b4cc9e8a525acbdca95075d619192d1a6b7eb86992a27227ecbbb11",
+          "size": 25490630
         }
       },
-      "dataAbi": "ffc1a5ee",
-      "recipeRelease": "v0.6.1-NX2-r1",
+      "dataAbi": "e69e83df",
+      "recipeRelease": "v0.6.1-NX2-r1-hotfix",
       "rom": {
         "code": "BPEI",
         "language": "it",
@@ -822,24 +822,24 @@
       "assets": {
         "recipe": {
           "path": "payload/es/emerald3ds.recipe",
-          "sha256": "7c63d248f1f6804d4f312f6544a78067b58033694d10567fc61a59ac68d3b1d6",
-          "size": 1993604
+          "sha256": "57a5f9950c2d70deebb53e857d1b27c0379784e47df1c1130e9490743a9ade77",
+          "size": 1988320
         },
         "smdh": {
           "path": "payload/es/emerald-nx2.nro",
           "releaseAsset": "emerald-nx2.nro",
-          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
           "size": 390342
         },
         "threeDsx": {
           "path": "payload/es/emerald-game.nro",
           "releaseAsset": "emerald-game-es.nro",
-          "sha256": "84880ceab12836da63fbf4ea6f9b09baae1e338273efb280864c0c218683799e",
+          "sha256": "895ce7bc1361ec9be58aef66e05d7971d26e38b104025854342222ad20bb8497",
           "size": 25486534
         }
       },
-      "dataAbi": "ad370800",
-      "recipeRelease": "v0.6.1-NX2-r1",
+      "dataAbi": "604f7248",
+      "recipeRelease": "v0.6.1-NX2-r1-hotfix",
       "rom": {
         "code": "BPES",
         "language": "es",
@@ -852,24 +852,24 @@
       "assets": {
         "recipe": {
           "path": "payload/fr/emerald3ds.recipe",
-          "sha256": "2db80f5b7c5f8cf61553855665e6ead4b1e05901e353b1d11dc244da668503fc",
-          "size": 1988528
+          "sha256": "1d57fdc785c5e3f569405b6d7d367a0ba4f6e17ec0198b563e51989cc341420d",
+          "size": 1990028
         },
         "smdh": {
           "path": "payload/fr/emerald-nx2.nro",
           "releaseAsset": "emerald-nx2.nro",
-          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
           "size": 390342
         },
         "threeDsx": {
           "path": "payload/fr/emerald-game.nro",
           "releaseAsset": "emerald-game-fr.nro",
-          "sha256": "c5fa3d85abfdf9087e04eb04e5b843cbdb876b41546901be860db1ca1fe3009c",
-          "size": 25486534
+          "sha256": "ac8211a18ae349d891cf8886ef6e09aa7e0cddfe2555fb286a0f3c2a5ce28254",
+          "size": 25490630
         }
       },
-      "dataAbi": "f2a332e7",
-      "recipeRelease": "v0.6.1-NX2-r1",
+      "dataAbi": "800dee71",
+      "recipeRelease": "v0.6.1-NX2-r1-hotfix",
       "rom": {
         "code": "BPEF",
         "language": "fr",
@@ -882,24 +882,24 @@
       "assets": {
         "recipe": {
           "path": "payload/de/emerald3ds.recipe",
-          "sha256": "897d14a6d140f27b5b076558452515aa3a86de8b4b2719fe01f2977923326724",
-          "size": 1987872
+          "sha256": "0bc602bf8979597842158b2d8cac0281471437c8bdccaff1da6b2bad426eaeec",
+          "size": 1990792
         },
         "smdh": {
           "path": "payload/de/emerald-nx2.nro",
           "releaseAsset": "emerald-nx2.nro",
-          "sha256": "82771635c2423bb22c78057a2b4906a7202776b983d0e45406ae40572d515dbd",
+          "sha256": "bac7f2d237f5e8b758691b441a8374c392e5fe34a640e5a2333598721ef88ab1",
           "size": 390342
         },
         "threeDsx": {
           "path": "payload/de/emerald-game.nro",
           "releaseAsset": "emerald-game-de.nro",
-          "sha256": "5c2e430249539b6d36994638d931a815e769b012cda4c2e2a257d240ab00014a",
+          "sha256": "fd07a8bff5be6197f76d9f6f990130c9d334bd6176d775dc2a15c80e76b44f7a",
           "size": 25490630
         }
       },
-      "dataAbi": "fa41c659",
-      "recipeRelease": "v0.6.1-NX2-r1",
+      "dataAbi": "9b5dd966",
+      "recipeRelease": "v0.6.1-NX2-r1-hotfix",
       "rom": {
         "code": "BPED",
         "language": "de",
